@@ -1,6 +1,6 @@
 # Cart Management Application (Shopping List)
 
-**Deploying Cart Management Application to Cloud**
+**Cart management application hosted on AWS using Route 53, S3, CloudFront and EC2.**
 
 ## Project Overview
 
